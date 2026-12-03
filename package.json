@@ -1,0 +1,12 @@
+{
+  "name": "mcp-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@argos-ci/playwright": "^8.0.2",
+    "@playwright/test": "^1.65.2"
+  }
+}
